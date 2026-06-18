@@ -1,0 +1,5 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "golang.go",
+  "go.goroot": "/home/system/.local/share/mise/installs/go/1.23.12"
+}
